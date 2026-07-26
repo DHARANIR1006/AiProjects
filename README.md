@@ -11,6 +11,7 @@ An end-to-end, multi-agent AI analytics platform built with **n8n** that automat
 * **GitHub Repository:** [DHARANIR1006/marketlogic-stream](https://github.com/DHARANIR1006/marketlogic-stream)
 * **Live Interactive Demo:** [MarketLogic Stream App](https://preview--marketlogic-stream.lovable.app/)
 * **Tech Stack:** React, Vite, Tailwind CSS, n8n Agentic Workflows
+* ![n8n Workflow Architecture](./marketlogicflow%20Jul%2027,%202026,%2001_21_09%20AM.png)
 ---
 
 ## 📌 Project Overview
