@@ -6,6 +6,11 @@ Intelligent-Automation-Workflows
 
 An end-to-end, multi-agent AI analytics platform built with **n8n** that automates the collection, normalization, analysis, and visualization of omnichannel beauty retail data.
 
+
+### 🌐 MarketLogic Analytics – Omnichannel Insight Dashboard
+* **GitHub Repository:** [DHARANIR1006/marketlogic-stream](https://github.com/DHARANIR1006/marketlogic-stream)
+* **Live Interactive Demo:** [MarketLogic Stream App](https://preview--marketlogic-stream.lovable.app/)
+* **Tech Stack:** React, Vite, Tailwind CSS, n8n Agentic Workflows
 ---
 
 ## 📌 Project Overview
